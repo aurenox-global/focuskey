@@ -4,96 +4,84 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Focus Key — un teclado para Android que no pide internet</title>
-<meta name="description" content="Focus Key es un teclado para Android: predicción y corrección sin conexión en español, inglés, alemán y polaco, sin anuncios, sin cuentas y sin permiso de internet. 1,4 MB.">
-<meta name="theme-color" content="#f5f6f8">
+<meta name="description" content="Focus Key es un teclado para Android: predicción y corrección sin conexión en español, inglés, alemán y polaco. Sin anuncios, sin cuentas y sin permiso de internet. 1,4 MB.">
+<meta name="theme-color" content="#0a0c10">
+<meta property="og:title" content="Focus Key — un teclado para Android que no pide internet">
+<meta property="og:description" content="Focus Key es un teclado para Android: predicción y corrección sin conexión en español, inglés, alemán y polaco. Sin anuncios, sin cuentas y sin permiso de internet. 1,4 MB.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aurenox-global.github.io/focuskey/">
+<meta property="og:image" content="https://aurenox-global.github.io/focuskey/assets/teclado-real.png">
 <link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="stylesheet" href="estilos.css">
+<link rel="alternate" hreflang="es" href="https://aurenox-global.github.io/focuskey/">
+<link rel="alternate" hreflang="en" href="https://aurenox-global.github.io/focuskey/en/">
+<link rel="alternate" hreflang="de" href="https://aurenox-global.github.io/focuskey/de/">
+<link rel="alternate" hreflang="pl" href="https://aurenox-global.github.io/focuskey/pl/">
+<link rel="alternate" hreflang="x-default" href="https://aurenox-global.github.io/focuskey/">
 </head>
 <body>
 <header class="top">
   <div class="wrap nav">
-    <a class="brand" href="./"><img src="assets/icon.png" alt="" width="32" height="32">Focus Key</a>
-    <button class="menu-btn" aria-label="Abrir menú" data-menu-toggle>☰</button>
-    <nav class="nav-links" data-menu>
+    <a class="brand" href="./"><img src="assets/icon.png" alt="" width="28" height="28">Focus Key</a>
+    <nav class="mainnav" id="mainnav">
       <a href="#porque">Por qué es bueno</a>
       <a href="#privacidad">Privacidad</a>
       <a href="#capturas">Capturas</a>
       <a href="#descargar">Descargar</a>
     </nav>
+    <div class="langs" aria-label="Language">
+      <a href="" class="on" hreflang="es">ES</a><a href="en/" class="" hreflang="en">EN</a><a href="de/" class="" hreflang="de">DE</a><a href="pl/" class="" hreflang="pl">PL</a>
+    </div>
+    <button class="menu-btn" aria-label="Menú" data-menu-toggle>☰</button>
   </div>
 </header>
 
 <main>
   <div class="wrap hero">
     <div class="hero-copy">
-      <span class="eyebrow">Android · sin conexión</span>
-      <h1>Un teclado que escribe contigo<br>y no pide internet.</h1>
-      <p class="lead">Focus Key es un teclado para Android pensado para escribir rápido en español. Trae su propio diccionario, su corrector y sus emojis: no necesita conectarse a nada, no muestra anuncios y no crea cuentas.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="https://github.com/aurenox-global/focuskey/releases/download/v1.3.1-pred/FocusKey-1.3.1-pred.apk">Descargar APK (1,4 MB)</a>
-        <a class="btn btn-outline" href="#porque">Ver por qué es bueno</a>
+      <span class="eyebrow"><i></i>Teclado para Android · 1,4 MB · sin conexión</span>
+      <h1>Un teclado que escribe contigo y <span class="accent">no pide internet.</span></h1>
+      <p class="lead">Focus Key trae su diccionario, su corrector y sus emojis dentro de la app. Predice, corrige y aprende tus palabras sin salir del teléfono. No hay anuncios, ni cuentas, ni permiso de internet.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/aurenox-global/focuskey/releases/download/v1.3.1-pred/FocusKey-1.3.1-pred.apk">Descargar APK · 1,4 MB</a>
+        <a class="btn btn-ghost" href="#porque">Ver por qué es bueno</a>
       </div>
-      <ul class="pills">
-        <li>Sin permiso de internet</li>
-        <li>Sin anuncios</li>
-        <li>4 idiomas</li>
-        <li>Android 8 o superior</li>
-      </ul>
+      <ul class="chips"><li>Android 8 o superior</li><li>Sin permiso de internet</li><li>Sin anuncios</li><li>4 idiomas</li></ul>
     </div>
-    <div class="hero-visual">
-      <img src="assets/teclado-real.png" alt="Focus Key abierto en un teléfono Android, con la barra de números y las letras en orden aleatorio" width="540" height="1188">
+    <div class="hero-art">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="phone"><img src="assets/teclado-real.png" alt="Teclado Focus Key en tema oscuro: fila de números, letras en orden aleatorio, barra de espacio ancha" width="540" height="1188"></div>
     </div>
   </div>
 
   <div class="wrap">
-    <div class="trust-strip">
-      <div class="trust"><strong>1</strong><span>permiso: vibrar</span></div>
-      <div class="trust"><strong>1,4 MB</strong><span>el APK completo</span></div>
-      <div class="trust"><strong>0</strong><span>anuncios y rastreadores</span></div>
-      <div class="trust"><strong>4</strong><span>idiomas: ES, EN, DE, PL</span></div>
-    </div>
+    <div class="stats"><div class="stat"><b>1</b><span>permiso: vibrar</span></div><div class="stat"><b>1,4 MB</b><span>todo el APK</span></div><div class="stat"><b>0</b><span>anuncios, cuentas y analíticas</span></div><div class="stat"><b>4</b><span>idiomas: ES · EN · DE · PL</span></div></div>
   </div>
 
   <section id="porque">
     <div class="wrap">
       <div class="section-head">
         <h2>Por qué Focus Key es bueno</h2>
-        <p>Porque hace pocas cosas y las hace bien. Y las hace en tu teléfono, no en el de nadie más.</p>
+        <p>Hace pocas cosas y las hace bien. Y todas ocurren en tu teléfono.</p>
       </div>
-      <div class="grid grid-2">
-        <div class="card">
-          <h3>No tiene permiso de internet</h3>
-          <p>El APK no declara <code>INTERNET</code> y dentro no hay código de red. No es una promesa de privacidad en la letra pequeña: simplemente no existe la puerta por donde saldrían tus datos. En los ajustes de Android solo verás un permiso, <code>VIBRATE</code>, y es para la vibración opcional al pulsar.</p>
-        </div>
-        <div class="card">
-          <h3>Predicción y corrección sin conexión</h3>
-          <p>Los diccionarios de español, inglés, alemán y polaco van dentro de la app. Te sugiere la siguiente palabra, te corrige las erratas al pulsar espacio sin tocar los nombres propios y aprende las palabras que más usas. Ese aprendizaje se queda en el almacenamiento privado de la app, se borra con un botón y en Incógnito no se guarda nada.</p>
-        </div>
-        <div class="card">
-          <h3>Diseño cómodo</h3>
-          <p>Barra de sugerencias encima de las letras, acentos manteniendo pulsada la vocal, fila de números opcional (como en iOS), emojis, portapapeles con historial en memoria y altura del teclado ajustable del 80 % al 130 %. La puntuación está a un toque y la barra de espacio cambia de idioma con una pulsación larga.</p>
-        </div>
-        <div class="card highlight">
-          <h3>Seguridad contra IA</h3>
-          <p>Una opción que puedes activar cuando quieras: cada vez que se abre el teclado, las letras cambian de sitio al azar. Los modificadores y la puntuación se quedan donde están, pero por dónde caen tus dedos ya no sirve ni a un keylogger ni a un sistema que intente reconocer tu escritura por la pantalla.</p>
-        </div>
-      </div>
+      <div class="cards"><article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.8v5.5c0 4.6-3 7.6-7 9.2-4-1.6-7-4.6-7-9.2V5.8L12 3z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>No pide internet</h3><p>El APK no declara INTERNET y no tiene código de red. No es una promesa en la letra pequeña: no hay puerta por donde salgan tus datos. El único permiso es VIBRATE, para la vibración opcional al pulsar.</p></article><article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.4L18 9.2l-4.1 1.8L12 15.4l-1.9-4.4L6 9.2l4.1-1.8L12 3z"/><path d="M18.5 15.5l.8 1.8 1.8.8-1.8.8-.8 1.8-.8-1.8-1.8-.8 1.8-.8.8-1.8z"/></svg></div><h3>Predicción y corrección sin conexión</h3><p>Diccionarios de español, inglés, alemán y polaco dentro de la app. Sugiere la siguiente palabra, corrige erratas al pulsar espacio sin tocar los nombres propios y aprende cómo escribes. Ese aprendizaje vive en el almacenamiento privado de la app, se borra con un botón y se desactiva en Incógnito.</p></article><article class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5"/><path d="M6 9.5h.01M9.5 9.5h.01M13 9.5h.01M16.5 9.5h.01M6 13h.01M9.5 13h.01M13 13h.01M16.5 13h.01M8 16.5h8"/></svg></div><h3>Cómodo desde el primer toque</h3><p>Barra de sugerencias sobre las letras, acentos con pulsación larga, fila de números opcional, emojis, portapapeles local y altura ajustable del 80 al 130 %. La barra de espacio es ancha y cambia de idioma con pulsación larga.</p></article><article class="card hi"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h4l8 10h4M4 17h4l8-10h4"/><path d="M18 5l3 2-3 2M18 15l3 2-3 2"/></svg></div><h3>Seguridad contra IA</h3><p>Si la activas, cada vez que se abre el teclado las letras cambian de sitio al azar. Los modificadores y la puntuación no se mueven. Por dónde caen tus dedos deja de servirle a un keylogger o a una cámara que intente leer tu escritura.</p></article></div>
     </div>
   </section>
 
-  <section id="privacidad" class="tint">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Privacidad de verdad</h2>
-        <p>Esto es todo lo que la app toca del sistema. Ni más ni menos.</p>
+  <section id="privacidad" class="band">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <h2>Privacidad de verdad</h2>
+          <p>Esto es todo lo que la app toca del sistema.</p>
+        </div>
+        <ul class="checklist"><li>Solo un permiso normal: VIBRATE, para la vibración opcional.</li><li>Sin INTERNET, sin analíticas, sin cuentas, sin anuncios y sin WebView.</li><li>El portapapeles se lee solo al pulsar su botón; el historial vive en memoria.</li><li>Copias de seguridad de Android desactivadas: las preferencias son privadas de la app.</li><li>En campos de contraseña no hay sugerencias, ni corrección, ni aprendizaje.</li><li>El aprendizaje local y los emojis recientes se pueden borrar cuando quieras.</li></ul>
       </div>
-      <div class="checklist">
-        <p>El único permiso es la vibración. En el manifiesto no hay más.</p>
-        <p>No hay INTERNET, ni analíticas, ni cuentas, ni anuncios, ni WebView.</p>
-        <p>El portapapeles solo se lee cuando pulsas su botón, y ese historial vive en memoria.</p>
-        <p>Las copias de seguridad de Android están desactivadas: las preferencias son privadas de la app.</p>
-        <p>En los campos de contraseña no hay sugerencias, ni corrección, ni aprendizaje.</p>
-        <p>Los ajustes, el modelo de aprendizaje y los emojis recientes se pueden borrar cuando quieras.</p>
+      <div class="manifest" aria-label="AndroidManifest">
+        <div class="manifest-head"><span class="dots"><i></i><i></i><i></i></span>AndroidManifest.xml</div>
+        <pre><code><span class="c">&lt;!-- // INTERNET: aquí no está --&gt;</span>
+&lt;<span class="t">uses-permission</span> <span class="a">android:name</span>=<span class="s">"android.permission.VIBRATE"</span> /&gt;</code></pre>
       </div>
     </div>
   </section>
@@ -102,48 +90,60 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Cómo se ve</h2>
-        <p>Captura real de un teléfono con la fila de números activada y la Seguridad contra IA encendida.</p>
+        <p>Capturas reales, tema oscuro. Fila de números activa y Seguridad contra IA encendida.</p>
       </div>
-      <figure class="shot">
-        <img src="assets/teclado-detalle.png" alt="Detalle del teclado Focus Key en tema oscuro: fila de números, letras en orden aleatorio, barra de espacio ancha y tecla de borrar" loading="lazy">
-        <figcaption>La barra de espacio es más ancha y la tecla de enter más estrecha, para alcanzar el espacio sin mirar.</figcaption>
-      </figure>
-      <div class="features">
-        <div><span>◧</span> Barra de sugerencias con predicción de la siguiente palabra</div>
-        <div><span>✓</span> Autocorrección al pulsar espacio o puntuación</div>
-        <div><span>é</span> Acentos y eñe con pulsación larga</div>
-        <div><span>1 2 3</span> Fila de números opcional</div>
-        <div><span>☺</span> Emojis y portapapeles local</div>
-        <div><span>↑</span> Altura del teclado 80–130 %</div>
-        <div><span>◐</span> Tema claro, oscuro o el del sistema</div>
-        <div><span>●</span> Incógnito: no aprende y marca la ventana como segura</div>
+      <div class="shots">
+        <figure class="shot">
+          <div class="phone small"><img src="assets/teclado-real.png" alt="Teclado Focus Key en tema oscuro: fila de números, letras en orden aleatorio, barra de espacio ancha" width="540" height="1188" loading="lazy"></div>
+          <figcaption>Seguridad contra IA activa: las letras cambian de lugar cada vez que se abre el teclado.</figcaption>
+        </figure>
+        <figure class="shot wide">
+          <img class="detail" src="assets/teclado-detalle.png" alt="Detalle del teclado: barra de espacio ancha, tecla de enter estrecha y barra con portapapeles" width="720" height="677" loading="lazy">
+          <figcaption>Barra de espacio ancha y enter estrecho: el pulgar llega sin mirar.</figcaption>
+        </figure>
+      </div>
+      <div class="feat">
+        <h3>Lo que trae</h3>
+        <ul class="features"><li>Sugerencias de la siguiente palabra y completado</li><li>Autocorrección al pulsar espacio o puntuación</li><li>Acentos, eñe y diéresis con pulsación larga</li><li>Fila de números opcional</li><li>Emojis y portapapeles local</li><li>Incógnito: no guarda nada</li><li>Tema claro, oscuro o el del sistema</li><li>Altura del teclado del 80 % al 130 %</li><li>Idioma de la interfaz: sistema, español o inglés</li><li>4 idiomas de escritura: ES, EN, DE, PL</li></ul>
       </div>
     </div>
   </section>
 
-  <section id="descargar" class="tint">
-    <div class="wrap download">
-      <div>
-        <h2>Descargar Focus Key 1.3.1</h2>
-        <p>APK firmado de 1,4 MB. Funciona en Android 8.0 o superior (arm64).</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/aurenox-global/focuskey/releases/download/v1.3.1-pred/FocusKey-1.3.1-pred.apk">Descargar desde GitHub</a>
-          <a class="btn btn-outline" href="https://gofile.io/d/6O2Q1le5">Espejo en Gofile</a>
+  <section id="descargar" class="band">
+    <div class="wrap">
+      <div class="dpanel">
+        <div>
+          <h2>Descargar Focus Key 1.3.1</h2>
+          <p class="dlead">APK firmado de 1,4 MB. Android 8.0 o superior.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/aurenox-global/focuskey/releases/download/v1.3.1-pred/FocusKey-1.3.1-pred.apk">Descargar APK (GitHub)</a>
+            <a class="btn btn-ghost" href="https://gofile.io/d/6O2Q1le5">Espejo en Gofile</a>
+          </div>
+          <div class="meta">
+            <span class="pill">versionCode 24 · v1.3.1-pred</span>
+            <span class="pill sha">SHA-256: 5cd66cbb4165d8b9002392e830af4b3c017865f5d0b97f4e236f3b6f0c44f5d5</span>
+          </div>
         </div>
+        <ol class="steps"><li>Descarga el APK y ábrelo. Si Android pide permiso para instalar desde esta fuente, dáselo solo para esta instalación.</li><li>Abre Ajustes → Sistema → Idiomas e introducción de texto → Teclados en pantalla y activa Focus Key.</li><li>Elige Focus Key como teclado activo. El teclado anterior sigue instalado.</li></ol>
       </div>
-      <ol class="steps">
-        <li>Descarga el APK y ábrelo. Si Android pide permiso para instalar apps de esta fuente, dáselo solo a esta instalación.</li>
-        <li>Ve a <em>Ajustes → Sistema → Idiomas e introducción de texto → Teclados en pantalla</em> (el nombre exacto cambia según el fabricante) y activa <strong>Focus Key</strong>.</li>
-        <li>Elige Focus Key como teclado. Si más adelante quieres volver al de antes, el de antes sigue donde estaba.</li>
-      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head"><h2>Preguntas frecuentes</h2></div>
+      <div class="faq"><details><summary>¿De verdad no usa internet?</summary><p>No. El APK no tiene el permiso INTERNET ni código de red. Puedes comprobarlo en Ajustes → Aplicaciones → Focus Key → Permisos: solo aparece Vibrar.</p></details><details><summary>¿Qué hace la Seguridad contra IA?</summary><p>Reordena las letras al azar cada vez que se abre el teclado, solo mientras está activada. Los acentos siguen en su tecla y escribes siempre la letra que ves.</p></details><details><summary>¿Se puede cambiar de idioma?</summary><p>Sí: activa los que quieras en Ajustes → Idiomas y mantén pulsada la barra de espacio para cambiar entre ellos.</p></details><details><summary>¿Funciona sin conexión?</summary><p>Todo funciona sin conexión: diccionarios, predicción, corrección y emojis.</p></details></div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <p>Focus Key lo hizo Andrés Mag (Cuba). Esta web es estática y no guarda nada, como la app.</p>
-    <p><a href="https://github.com/aurenox-global/focuskey">Código de la web en GitHub</a></p>
+  <div class="wrap foot">
+    <div>
+      <p>Focus Key es un proyecto de Andrés Mag (Cuba).</p>
+      <p><a href="https://github.com/aurenox-global/focuskey">Código de esta web en GitHub</a> · <a href="https://github.com/aurenox-global/focuskey/releases">Versión 1.3.1</a></p>
+    </div>
+    <div class="langs foot-langs"><a href="" class="on" hreflang="es">ES</a><a href="en/" class="" hreflang="en">EN</a><a href="de/" class="" hreflang="de">DE</a><a href="pl/" class="" hreflang="pl">PL</a></div>
   </div>
 </footer>
 
