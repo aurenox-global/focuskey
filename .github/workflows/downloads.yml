@@ -17,7 +17,7 @@ jobs:
       - name: Leer descargas del release
         id: d
         run: |
-          N=$(curl -fsS https://api.github.com/repos/aurenox-global/focuskey/releases/tags/v1.3.1-pred | jq '[.assets[].download_count] | add // 0')
+          N=$(curl -fsS "https://api.github.com/repos/aurenox-global/focuskey/releases?per_page=100" | jq '[.[] | .assets[]? | .download_count] | add // 0')
           echo "n=$N" >> "$GITHUB_OUTPUT"
 
       - name: Generar badge
