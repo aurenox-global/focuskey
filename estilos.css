@@ -173,3 +173,4 @@ footer a:hover{color:var(--ink)}
   .brand{font-size:15.5px}
   .langs a{padding:6px 8px;font-size:11px}
 }
+.dl-count b{color:var(--ink);font-variant-numeric:tabular-nums}
